@@ -40,7 +40,7 @@ This project builds a machine learning system to detect anomalies in industrial 
 - Detects abnormal sensor behavior using machine learning  
 - Interactive dashboard for visualization  
 - Supports multiple sensor types  
-- Highlights anomalies in real time  
+- Highlights anomalous observations in interactive time-series charts 
 
 ---
 ## Key Results
@@ -58,18 +58,21 @@ The synthetic experiment uses a known anomaly proportion. These results do not e
 
 
 ---
-## ▶️ How to Run
+
+## How to Run
 
 ```bash
 pip install -r requirements.txt
 python generate_data.py
 streamlit run app.py
+```
 
 To run the predictive maintenance benchmark:
 
 ```bash
 python real_data_test.py
 ```
+
 
 ---
 ## Limitations and Future Improvements
